@@ -53,6 +53,11 @@ public:
     void executeStatement(
         SQLHSTMT stmt) override;
 
+    SQLHDBC connection() const
+    {
+        return connection_;
+    }
+
     // ========================================================
     // Fetch
     // ========================================================
